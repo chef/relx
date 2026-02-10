@@ -1,3 +1,10 @@
+# Archived 3rd-Party Fork
+This repository is an archived copy of a 3rd-party open-source project that Progress Chef contributed to.
+It was archived as part of the [Repository Standardization Initiative](https://github.com/chef-boneyard/oss-repo-standardization-2025).
+No further contributions are anticipated to be made.
+
+---
+
 _The chef/relx fork of this project is used internally by Chef Software, Inc. in one specific case and is not meant to be used by anybody for any other reason. Please use [erlware/relx](https://github.com/erlware/relx) instead._
 
 [![Build Status](https://travis-ci.org/erlware/relx.png?branch=master)](https://travis-ci.org/erlware/relx)
